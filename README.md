@@ -18,6 +18,8 @@ questions — grounded in your documents and citing its sources.
 
 ---
 
+![local-rag web app: asking a question and getting an answer grounded in the documents, with source citations and similarity scores](docs/screenshot.jpg)
+
 ## ✨ Why this project
 
 Most RAG demos quietly send your documents to a paid cloud API. This one does
